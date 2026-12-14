@@ -5,7 +5,7 @@
     <string name="welcome_title">Welcome to Net Quota</string>
     <string name="role_title">Who is using this phone?</string>
     <string name="role_admin">I am the admin</string>
-    <string name="role_admin_desc">I pay the internet bill and set each person's quota</string>
+    <string name="role_admin_desc">I pay the internet bill and set each person\'s quota</string>
     <string name="role_member">I am a family member</string>
     <string name="role_member_desc">My home Wi-Fi usage is counted against my quota</string>
     <string name="your_name">Your name</string>
@@ -62,7 +62,7 @@
     <string name="status_exhausted">Your quota is finished</string>
     <string name="permissions_title">Setup &amp; permissions</string>
     <string name="perm_usage">Usage access</string>
-    <string name="perm_usage_desc">Lets the app read this phone's Wi-Fi data counters to count home usage</string>
+    <string name="perm_usage_desc">Lets the app read this phone\'s Wi-Fi data counters to count home usage</string>
     <string name="perm_vpn">VPN consent</string>
     <string name="perm_vpn_desc">A local on-device VPN is used only to pause internet when blocked or out of quota. It sends nothing anywhere.</string>
     <string name="perm_location">Location permission</string>
@@ -78,7 +78,7 @@
     <string name="health_ok">Protection is running</string>
     <string name="health_attention">Setup needs attention</string>
     <string name="honest_title">How this really works</string>
-    <string name="honest_body">Counting and pausing happen on each member's own phone, not on the router. A member can uninstall the app or revoke a permission; the admin then sees them go silent or sees the missing permission. Mobile data is never counted or blocked.</string>
+    <string name="honest_body">Counting and pausing happen on each member\'s own phone, not on the router. A member can uninstall the app or revoke a permission; the admin then sees them go silent or sees the missing permission. Mobile data is never counted or blocked.</string>
     <string name="error_generic">Something went wrong. Check your connection and try again.</string>
     <string name="error_room_not_found">Room not found. Check the code.</string>
     <string name="error_firebase_not_configured">Cloud is not configured in this build yet.</string>
@@ -86,7 +86,7 @@
     <string name="error_code_invalid">Enter the 6-digit room code</string>
     <string name="loading">Loading...</string>
     <string name="leave_room">Leave room</string>
-    <string name="leave_room_confirm">Leave this room and reset this phone's role?</string>
+    <string name="leave_room_confirm">Leave this room and reset this phone\'s role?</string>
     <string name="change_role">Reset role</string>
     <string name="counting_note">Counting home Wi-Fi only. Accuracy is approximate.</string>
     <string name="sync_window_note">While paused, the phone briefly reconnects every few minutes to check if the admin unblocked it.</string>
@@ -100,5 +100,5 @@
     <string name="mb">MB</string>
     <string name="day_of_month">Day %1$d</string>
     <string name="quota_for_format">Quota for %1$s</string>
-    <string name="period_usage_note">This period's home Wi-Fi usage</string>
+    <string name="period_usage_note">This period\'s home Wi-Fi usage</string>
 </resources>
